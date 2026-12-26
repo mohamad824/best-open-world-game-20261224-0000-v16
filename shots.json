@@ -1,7 +1,7 @@
 {
   "entry": "AETHERIA — Song of the Skybound Isles",
   "shots": [
-    { "file": "1-cover.jpg", "scene": "cover", "description": "Cover: anime hero+companion foreground, wide multi-district city behind: market plaza, dominant diagonal river with two bridges and sail boats, harbour lake with lighthouse, castle landmark, bright sky." },
+    { "file": "1-cover.jpg", "scene": "cover", "description": "Cover v16: bigger detailed hero face, gabled foreground roofs, dominant water sparkle, varied mountain ridges; anime hero+companion foreground, wide multi-district city behind." },
     { "file": "2-boss.jpg", "scene": "boss", "description": "Boss: Aurelion, Warden of Tides tide golem in circular stone arena with water ring and waterfall, hero foreground, boss bar." },
     { "file": "3-map.jpg", "scene": "map", "description": "Map: parchment city map panel over wide multi-district town stage." },
     { "file": "4-inventory.jpg", "scene": "inventory", "description": "Inventory: rarity grid, hero preview, stats and skill tree panel." }
